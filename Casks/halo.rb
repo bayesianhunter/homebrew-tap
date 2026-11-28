@@ -1,6 +1,6 @@
 cask "halo" do
-  version "0.8.3"
-  sha256 "6efb2434d35597c92999e2c05b75b9cd861653a7d4276c051f4b0b4f3278938a"
+  version "0.9.0"
+  sha256 "576977ef73a50956b902a2bf3cf56b3bad6cc165057cbe9fadac45a1f44615ce"
 
   url "https://github.com/bayesianhunter/halo/releases/download/v#{version}/Halo-#{version}.zip"
   name "Halo"
