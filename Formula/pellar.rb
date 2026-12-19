@@ -1,9 +1,9 @@
 class Pellar < Formula
   desc "App Store Connect release workflows for agents and developers"
   homepage "https://github.com/bayesianhunter/pellar"
-  url "https://github.com/bayesianhunter/pellar/releases/download/v0.68.0/pellar-0.68.0-darwin-arm64.tar.gz"
-  version "0.68.0"
-  sha256 "1c04a22aea73ab21c1c3e83d2c6a4e03ad4d095210eeaf584139eaf0975ca5ed"
+  url "https://github.com/bayesianhunter/pellar/releases/download/v0.69.0/pellar-0.69.0-darwin-arm64.tar.gz"
+  version "0.69.0"
+  sha256 "189085a6193e5d0d562d396ae14a9a6b0c38a2ccd9c23731e65ee86e25351cc7"
   license "Apache-2.0"
 
   depends_on :macos
@@ -29,7 +29,7 @@ class Pellar < Formula
     ENV["CFFIXED_USER_HOME"] = isolated_home.to_s
     ENV["PELLAR_CONFIG"] = (isolated_home/".config/pellar/config.json").to_s
     ENV.delete_if { |key, _| key.start_with?("ASC_", "APP_STORE_CONNECT_", "API_PRIVATE_KEYS_") }
-    assert_equal "0.68.0", JSON.parse(shell_output("#{bin}/pellar version --json")).fetch("data").fetch("version")
+    assert_equal "0.69.0", JSON.parse(shell_output("#{bin}/pellar version --json")).fetch("data").fetch("version")
     summary = JSON.parse(shell_output("#{bin}/pellar api summary --json")).fetch("data")
     assert_equal false, summary.fetch("credentialAccess")
     assert_equal false, summary.fetch("networkRequests")
